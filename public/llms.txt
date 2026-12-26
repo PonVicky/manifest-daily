@@ -1,0 +1,23 @@
+# ManifestDaily
+
+> Calm daily mindfulness app built by Bepel (Madurai, Tamil Nadu, India) for iOS and Android worldwide — featuring daily affirmations, ambient focus sessions, time-locked future-self letters in the Vault, and gentle progress tracking.
+
+## Core App Screens
+- **Home**: Personal daily greeting, active focus theme, today's affirmation card, and one-tap launch into a 25-minute focus session.
+- **Affirmations**: Full-screen reflection cards tailored to your focus area, category filtering, custom affirmation creation, favorites, and sharing.
+- **Focus**: Calm 15, 25, or 45-minute presets plus custom session durations, paired with Rain, Ocean, Forest, or silent ambient soundscapes and a recent session log.
+- **Vault**: Private time-locked letters written to your future self and sealed until a chosen unlock date.
+- **Progress**: Gentle streak tracking (day streak, best streak, completed sessions, total focus hours), monthly activity calendar, and personal rhythm insights.
+
+## Privacy & Architecture
+- **On-device storage**: Affirmations, Vault letters, streaks, and stats stay locally on your device. No account is required and no personal data is collected or sold.
+
+## Official Links
+- [ManifestDaily Website](https://manifestdaily.bepel.in/): Official product landing page.
+- [Apple App Store](https://apps.apple.com/in/app/manifestdaily-affirmations/id6780954528): Download ManifestDaily for iOS.
+- [Google Play Store](https://play.google.com/store/apps/details?id=com.bepel.manifestdaily&hl=en_IN): Download ManifestDaily for Android.
+- [Bepel Product Page](https://bepel.in/products/manifestdaily): ManifestDaily overview on the Bepel studio site.
+- [Support](https://manifestdaily.bepel.in/support): FAQs, subscription help, and contact (`ponvicky@icloud.com`).
+- [Privacy Policy](https://manifestdaily.bepel.in/privacy): On-device privacy details.
+- [Terms of Service](https://manifestdaily.bepel.in/terms): Terms of service.
+- [Instagram](https://instagram.com/trymanifestdaily): `@trymanifestdaily`.

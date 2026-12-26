@@ -151,10 +151,72 @@ html.ready .rise-in {
   }
 }
 
+/* ── Mascot feature orbit ── */
+@keyframes orbit-spin {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+@keyframes orbit-counter {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(-360deg); }
+}
+.orbit-spin {
+  animation: orbit-spin 36s linear infinite;
+}
+.orbit-counter {
+  animation: orbit-counter 36s linear infinite;
+}
+.orbit-ring:hover .orbit-spin,
+.orbit-ring:hover .orbit-counter,
+.orbit-ring:focus-within .orbit-spin,
+.orbit-ring:focus-within .orbit-counter {
+  animation-play-state: paused;
+}
+
+/* ── Phone mockup frame (from NewUpdate silhouette) ── */
+.phone-frame {
+  position: relative;
+  background: #1F1B18;
+  padding: 10px;
+  border-radius: 52px;
+  box-shadow:
+    inset 0 0 0 1px rgba(255, 248, 238, 0.14),
+    0 24px 48px -12px rgba(58, 48, 40, 0.24),
+    0 10px 20px -8px rgba(58, 48, 40, 0.14);
+}
+.phone-frame::before {
+  content: '';
+  position: absolute;
+  left: -3px;
+  top: 22%;
+  width: 3px;
+  height: 14%;
+  border-radius: 3px 0 0 3px;
+  background: #2E2823;
+  box-shadow: 0 38px 0 #2E2823;
+}
+.phone-frame::after {
+  content: '';
+  position: absolute;
+  right: -3px;
+  top: 26%;
+  width: 3px;
+  height: 18%;
+  border-radius: 0 3px 3px 0;
+  background: #2E2823;
+}
+.phone-screen {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 42px;
+  object-fit: contain;
+}
+
 @media (prefers-reduced-motion: reduce) {
   .cloud-a, .cloud-b, .cloud-c, .cloud-d,
   .mascot-bob, .pulse-dot, .aurora-a, .aurora-b, .aurora-c,
-  .light-rays, .mascot-breathe {
+  .light-rays, .mascot-breathe, .orbit-spin, .orbit-counter {
     animation: none !important;
   }
   html.ready .rise-in {
