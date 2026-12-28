@@ -6,6 +6,11 @@ import Footer from './components/Footer';
 import ProductShowcase from './components/ProductShowcase';
 import MascotOrbit from './components/MascotOrbit';
 
+const APP_STORE_URL =
+  'https://apps.apple.com/in/app/manifestdaily-affirmations/id6780954528'
+const PLAY_STORE_URL =
+  'https://play.google.com/store/apps/details?id=com.bepel.manifestdaily&hl=en_IN'
+
 // ─── Particles ───────────────────────────────────────────────────────────────
 
 function Particles() {
@@ -218,12 +223,12 @@ export default function App() {
         <Particles />
       </div>
 
-      <section className="relative w-full h-screen overflow-hidden" style={{ zIndex: 5 }}>
+      <section className="relative w-full min-h-screen flex flex-col overflow-x-clip" style={{ zIndex: 5 }}>
 
       {/* Hero */}
       <main
-        className="relative flex flex-col items-center justify-center text-center h-full"
-        style={{ zIndex: 5, padding: 'clamp(20px,4vh,52px) 24px', gap: 'clamp(14px,2vh,24px)' }}
+        className="relative flex flex-col items-center justify-center text-center flex-1"
+        style={{ zIndex: 5, padding: 'clamp(28px,5vh,56px) 24px', gap: 'clamp(14px,2vh,22px)' }}
       >
         {/* Wordmark */}
         <div
@@ -282,51 +287,65 @@ export default function App() {
         >
           Daily affirmations, calm focus, and sealed letters to who you're becoming.
         </p>
-      </main>
 
-      {/* Featured pill */}
-      <div
-        className="rise-in absolute left-1/2 -translate-x-1/2 sm:inline-flex hidden items-center"
-        style={
-          {
-            '--delay': '0.5s',
-            bottom: 'clamp(22px, 4vh, 40px)',
-            zIndex: 5,
-            gap: '10px',
-            padding: '10px 18px',
-            borderRadius: '100px',
-            background: 'rgba(255,253,249,0.55)',
-            backdropFilter: 'blur(14px)',
-            WebkitBackdropFilter: 'blur(14px)',
-            border: '1px solid rgba(255,255,255,0.5)',
-            boxShadow: '0 8px 24px rgba(58,48,40,0.07)',
-            fontSize: '0.78rem',
-            color: '#7A6B5D',
-          } as React.CSSProperties
-        }
-      >
-        <span
-          style={{
-            textTransform: 'uppercase',
-            letterSpacing: '0.16em',
-            fontWeight: 500,
-            color: '#D6A87A',
-            fontSize: '0.7rem',
-          }}
+        {/* Store Download Buttons */}
+        <div
+          className="rise-in flex flex-col sm:flex-row items-center justify-center gap-3 mt-2"
+          style={{ '--delay': '0.36s' } as React.CSSProperties}
         >
-          Featured
-        </span>
-        <span
-          style={{
-            width: '4px',
-            height: '4px',
-            borderRadius: '50%',
-            background: '#ECDFCE',
-            display: 'inline-block',
-          }}
-        />
-        <span style={{ fontWeight: 400 }}>A message to your future self</span>
-      </div>
+          <a
+            href={PLAY_STORE_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Get ManifestDaily on Google Play (opens in a new tab)"
+            className="bg-black text-white px-5 py-3.5 rounded-xl hover:bg-black/85 transition-colors border border-black shadow-sm inline-flex items-center justify-center sm:justify-start gap-3 w-[210px] sm:w-auto sm:min-w-[180px]"
+          >
+            <svg
+              width="22"
+              height="22"
+              viewBox="0 0 24 24"
+              fill="currentColor"
+              aria-hidden="true"
+            >
+              <path d="M3.609 1.814L13.792 12 3.61 22.186a1.75 1.75 0 0 1-.61-1.34V3.154c0-.517.224-.998.609-1.34zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.199-3.198l2.807 1.626a1 1 0 0 1 0 1.73l-2.808 1.626L15.206 12l2.492-2.491zM5.864 2.658L16.8 8.99l-2.302 2.302-8.634-8.634z" />
+            </svg>
+            <span className="flex flex-col items-start leading-tight">
+              <span className="text-[10px] font-mono uppercase tracking-wider text-white/75">
+                Get it on
+              </span>
+              <span className="text-[14px] font-semibold tracking-tight">
+                Google Play
+              </span>
+            </span>
+          </a>
+
+          <a
+            href={APP_STORE_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Download ManifestDaily on the App Store (opens in a new tab)"
+            className="border border-[#3A3028]/20 bg-white text-[#3A3028] px-5 py-3.5 rounded-xl hover:bg-[#3A3028] hover:text-[#FFFDF9] transition-colors shadow-sm inline-flex items-center justify-center sm:justify-start gap-3 w-[210px] sm:w-auto sm:min-w-[180px]"
+          >
+            <svg
+              width="22"
+              height="22"
+              viewBox="0 0 24 24"
+              fill="currentColor"
+              aria-hidden="true"
+            >
+              <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.64-.78 1.08-1.86.96-2.94-.93.04-2.06.62-2.72 1.4-.58.68-1.1 1.79-.96 2.84 1.04.08 2.08-.52 2.72-1.3z" />
+            </svg>
+            <span className="flex flex-col items-start leading-tight">
+              <span className="text-[10px] font-mono uppercase tracking-wider opacity-70">
+                Download on the
+              </span>
+              <span className="text-[14px] font-semibold tracking-tight">
+                App Store
+              </span>
+            </span>
+          </a>
+        </div>
+      </main>
       </section>
 
       {/* Product landing page showcase — shares the same hero background */}
